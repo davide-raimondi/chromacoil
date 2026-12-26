@@ -28,7 +28,7 @@ Gioca subito online dal tuo browser mobile o desktop:
 ### Esecuzione in Locale
 1. Clona il repository:
 ```bash
-git clone [https://github.com/davide-raimondi/chromacoil.git](https://github.com/davide-raimondi/chromacoil.git)
+git clone https://github.com/davide-raimondi/chromacoil.git
 ```
 2. Apri il file `index.html` in qualsiasi browser moderno.
 
