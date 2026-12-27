@@ -2,6 +2,11 @@
 
 *Arena arcade game with energy serpents, holographic power-ups and boss fights, in a single HTML file.*
 
+
+<p align="center">
+  <img src="https://image.thum.io/get/width/540/https://davide-raimondi.github.io/chromacoil/" alt="Schermata di chromacoil" width="320" />
+</p>
+
 > Gioco arcade arena ad alta intensità con serpenti energetici, power-up olografici e boss battle, sviluppato in architettura single-file.
 
 [![Gioca Ora](https://img.shields.io/badge/GIOCA%20ORA-Live%20su%20GitHub%20Pages-success?style=for-the-badge&logo=github)](https://davide-raimondi.github.io/chromacoil/)
